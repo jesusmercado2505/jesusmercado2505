@@ -18,3 +18,4 @@ into actionable insights. Currently completing a Data Analysis program at Triple
 ## 📫 Contact
 - LinkedIn: https://www.linkedin.com/in/jesus-antonio-mercado-montilla/ 
 - Email: jesusmercado2505@gmail.com
+- Portfolio: https://placid-plate-5c2.notion.site/Jesus-Antonio-Mercado-Montilla-d0bb6050c3b28319a79e0191c0edd70e 
