@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Jesús 👋
 
-<!--
-**jesusmercado2505/jesusmercado2505** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Political Scientist and aspiring Data Analyst, passionate about turning data 
+into actionable insights. Currently completing a Data Analysis program at TripleTen.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+
+- **Languages:** Python, SQL
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Tools:** Jupyter Notebook, GitHub
+
+## 🌐 Languages
+- English: Advanced Proficiency (C1) IELTS Academic Certified
+- Spanish: Native
+
+## 📫 Contact
+- LinkedIn: https://www.linkedin.com/in/jesus-antonio-mercado-montilla/ 
+- Email: jesusmercado2505@gmail.com
